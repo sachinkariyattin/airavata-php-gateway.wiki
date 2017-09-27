@@ -15,6 +15,3 @@ To display the Job status in the Experiment statistics page.
 In order to do this, changes need to be done to the following files
     `libraries/ExperimentUtilities.php`  
 `partials/experiment-container.blade.php`
-
-## Current Progress
-[https://github.com/airavata-courses/sachin-PGA/commit/96b43561ae8e1596f6a074dd03a23b22897e5d6b](https://github.com/airavata-courses/sachin-PGA/commit/96b43561ae8e1596f6a074dd03a23b22897e5d6b)
